@@ -1,0 +1,119 @@
+{
+ "versao": 1,
+ "demo": true,
+ "agente": "Fenix Trader",
+ "gerado_em": "2026-12-09 08:00:12 UTC",
+ "total_runs": 65,
+ "ultima_rodada": "2026-12-09 08:00:12 UTC",
+ "saldo": 10000.0,
+ "saldo_inicial": 10000.0,
+ "patrimonio": 9928.58,
+ "pico_patrimonio": 10157.6,
+ "max_drawdown_pct": 2.39,
+ "trades_fechados": 0,
+ "acertos": 0,
+ "taxa_acerto_pct": null,
+ "precos": {
+  "BTC": {
+   "preco": 48207.11,
+   "estimado": false,
+   "fonte": "coinbase",
+   "quando": "2026-12-09 08:00:04 UTC"
+  },
+  "ETH": {
+   "preco": 1435.9,
+   "estimado": false,
+   "fonte": "coinbase",
+   "quando": "2026-12-09 08:00:04 UTC"
+  },
+  "SOL": {
+   "preco": 60.24,
+   "estimado": false,
+   "fonte": "coinbase",
+   "quando": "2026-12-09 08:00:04 UTC"
+  }
+ },
+ "posicoes": [
+  {
+   "id": "SOL-0001",
+   "ativo": "SOL",
+   "lado": "short",
+   "entrada": 60.09,
+   "tamanho": 51.546392,
+   "stop": 62.03,
+   "alvo": 57.18,
+   "aberto_em": "2026-12-09 00:46:35 UTC",
+   "origem": "manual",
+   "motivo": "ABERTURA MANUAL a pedido do Guilherme (nao e sinal da estrategia) | Cruzamento EMA12 x EMA26 (para baixo) na vela fechada de 2026-12-08 20:00 UTC | EMA12 59.92 x EMA26 61.00 | RSI14 44.4 | ATR14 1.94",
+   "indicadores": {
+    "ema_curta": 59.92,
+    "ema_longa": 61.0,
+    "rsi14": 44.41,
+    "atr14": 1.94,
+    "fechamento": 59.66,
+    "vela_fechada_em": "2026-12-08 20:00 UTC"
+   },
+   "preco_atual": 60.24,
+   "preco_estimado": false,
+   "fonte_preco": "coinbase",
+   "pnl_aberto": -7.73,
+   "pnl_liquido_taxa": -13.93
+  },
+  {
+   "id": "BTC-0002",
+   "ativo": "BTC",
+   "lado": "short",
+   "entrada": 47410.8,
+   "tamanho": 0.06302,
+   "stop": 48997.6,
+   "alvo": 45030.6,
+   "aberto_em": "2026-12-09 00:56:53 UTC",
+   "origem": "manual",
+   "motivo": "ABERTURA MANUAL a pedido do Guilherme (nao e sinal da estrategia) | Cruzamento EMA12 x EMA26 (para baixo) na vela fechada de 2026-12-08 20:00 UTC | EMA12 47,165.61 x EMA26 47,895.46 | RSI14 46.4 | ATR14 1,586.80",
+   "indicadores": {
+    "ema_curta": 47165.61,
+    "ema_longa": 47895.46,
+    "rsi14": 46.35,
+    "atr14": 1586.8,
+    "fechamento": 47283.62,
+    "vela_fechada_em": "2026-12-08 20:00 UTC"
+   },
+   "preco_atual": 48207.11,
+   "preco_estimado": false,
+   "fonte_preco": "coinbase",
+   "pnl_aberto": -50.18,
+   "pnl_liquido_taxa": -56.21
+  },
+  {
+   "id": "ETH-0003",
+   "ativo": "ETH",
+   "lado": "short",
+   "entrada": 1429.86,
+   "tamanho": 2.235136,
+   "stop": 1474.6,
+   "alvo": 1362.75,
+   "aberto_em": "2026-12-09 00:56:59 UTC",
+   "origem": "manual",
+   "motivo": "ABERTURA MANUAL a pedido do Guilherme (nao e sinal da estrategia) | Cruzamento EMA12 x EMA26 (para baixo) na vela fechada de 2026-12-08 20:00 UTC | EMA12 1,438.83 x EMA26 1,457.33 | RSI14 44.6 | ATR14 44.74",
+   "indicadores": {
+    "ema_curta": 1438.83,
+    "ema_longa": 1457.33,
+    "rsi14": 44.64,
+    "atr14": 44.74,
+    "fechamento": 1428.19,
+    "vela_fechada_em": "2026-12-08 20:00 UTC"
+   },
+   "preco_atual": 1435.9,
+   "preco_estimado": false,
+   "fonte_preco": "coinbase",
+   "pnl_aberto": -13.5,
+   "pnl_liquido_taxa": -19.91
+  }
+ ],
+ "ultimos_trades": [],
+ "ultimos_eventos": [
+  "BTC: mantendo SHORT (entrada US$ 47,410.80, stop US$ 48,997.60, alvo US$ 45,030.60, RSI 51.4)",
+  "ETH: mantendo SHORT (entrada US$ 1,429.86, stop US$ 1,474.60, alvo US$ 1,362.75, RSI 46.7)",
+  "SOL: mantendo SHORT (entrada US$ 60.09, stop US$ 62.03, alvo US$ 57.18, RSI 47.2)"
+ ]
+}
