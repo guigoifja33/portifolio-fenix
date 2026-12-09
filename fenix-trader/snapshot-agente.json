@@ -2,12 +2,12 @@
  "versao": 1,
  "demo": true,
  "agente": "Fenix Trader",
- "gerado_em": "2026-12-09 08:59:59 UTC",
- "total_runs": 70,
- "ultima_rodada": "2026-12-09 08:59:59 UTC",
+ "gerado_em": "2026-12-09 09:14:55 UTC",
+ "total_runs": 71,
+ "ultima_rodada": "2026-12-09 09:14:55 UTC",
  "saldo": 10000.0,
  "saldo_inicial": 10000.0,
- "patrimonio": 9876.85,
+ "patrimonio": 9896.95,
  "pico_patrimonio": 10157.6,
  "max_drawdown_pct": 2.76,
  "trades_fechados": 0,
@@ -15,22 +15,22 @@
  "taxa_acerto_pct": null,
  "precos": {
   "BTC": {
-   "preco": 48532.27,
+   "preco": 48393.42,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-09 08:59:53 UTC"
+   "quando": "2026-12-09 09:14:51 UTC"
   },
   "ETH": {
-   "preco": 1443.65,
+   "preco": 1440.65,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-09 08:59:53 UTC"
+   "quando": "2026-12-09 09:14:51 UTC"
   },
   "SOL": {
-   "preco": 60.51,
+   "preco": 60.42,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-09 08:59:53 UTC"
+   "quando": "2026-12-09 09:14:51 UTC"
   }
  },
  "posicoes": [
@@ -53,11 +53,11 @@
     "fechamento": 59.66,
     "vela_fechada_em": "2026-12-08 20:00 UTC"
    },
-   "preco_atual": 60.51,
+   "preco_atual": 60.42,
    "preco_estimado": false,
    "fonte_preco": "coinbase",
-   "pnl_aberto": -21.65,
-   "pnl_liquido_taxa": -27.87
+   "pnl_aberto": -17.01,
+   "pnl_liquido_taxa": -23.22
   },
   {
    "id": "BTC-0002",
@@ -78,11 +78,11 @@
     "fechamento": 47283.62,
     "vela_fechada_em": "2026-12-08 20:00 UTC"
    },
-   "preco_atual": 48532.27,
+   "preco_atual": 48393.42,
    "preco_estimado": false,
    "fonte_preco": "coinbase",
-   "pnl_aberto": -70.68,
-   "pnl_liquido_taxa": -76.72
+   "pnl_aberto": -61.92,
+   "pnl_liquido_taxa": -67.96
   },
   {
    "id": "ETH-0003",
@@ -103,11 +103,11 @@
     "fechamento": 1428.19,
     "vela_fechada_em": "2026-12-08 20:00 UTC"
    },
-   "preco_atual": 1443.65,
+   "preco_atual": 1440.65,
    "preco_estimado": false,
    "fonte_preco": "coinbase",
-   "pnl_aberto": -30.82,
-   "pnl_liquido_taxa": -37.25
+   "pnl_aberto": -24.12,
+   "pnl_liquido_taxa": -30.53
   }
  ],
  "ultimos_trades": [],

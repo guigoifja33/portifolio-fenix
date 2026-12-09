@@ -263,19 +263,84 @@
     }
    ],
    "executados": []
+  },
+  {
+   "rodada": 71,
+   "gerado_em": "2026-12-09 09:14:55 UTC",
+   "resumo": "BTC: Mantendo SHORT · ETH: Mantendo SHORT · SOL: Mantendo SHORT",
+   "analises": [
+    {
+     "ativo": "BTC",
+     "preco": 48393.42,
+     "vela_fechada_em": "2026-12-09 04:00 UTC",
+     "ema_curta": 47360.13,
+     "ema_longa": 47886.4,
+     "rsi14": 51.41,
+     "atr14": 1524.4,
+     "acao": "manter",
+     "decisao": "Mantendo SHORT — stop US$ 48,997.60, alvo US$ 45,030.60, RSI 51.4",
+     "decisao_curta": "Mantendo SHORT",
+     "posicao_antes": {
+      "id": "BTC-0002",
+      "lado": "short",
+      "entrada": 47410.8,
+      "stop": 48997.6,
+      "alvo": 45030.6
+     }
+    },
+    {
+     "ativo": "ETH",
+     "preco": 1440.65,
+     "vela_fechada_em": "2026-12-09 04:00 UTC",
+     "ema_curta": 1436.35,
+     "ema_longa": 1453.39,
+     "rsi14": 46.69,
+     "atr14": 43.3,
+     "acao": "manter",
+     "decisao": "Mantendo SHORT — stop US$ 1,474.60, alvo US$ 1,362.75, RSI 46.7",
+     "decisao_curta": "Mantendo SHORT",
+     "posicao_antes": {
+      "id": "ETH-0003",
+      "lado": "short",
+      "entrada": 1429.86,
+      "stop": 1474.6,
+      "alvo": 1362.75
+     }
+    },
+    {
+     "ativo": "SOL",
+     "preco": 60.42,
+     "vela_fechada_em": "2026-12-09 04:00 UTC",
+     "ema_curta": 59.93,
+     "ema_longa": 60.85,
+     "rsi14": 47.2,
+     "atr14": 1.86,
+     "acao": "manter",
+     "decisao": "Mantendo SHORT — stop US$ 62.03, alvo US$ 57.18, RSI 47.2",
+     "decisao_curta": "Mantendo SHORT",
+     "posicao_antes": {
+      "id": "SOL-0001",
+      "lado": "short",
+      "entrada": 60.09,
+      "stop": 62.03,
+      "alvo": 57.18
+     }
+    }
+   ],
+   "executados": []
   }
  ],
- "gerado_em": "2026-12-09 08:59:59 UTC",
- "rodada": 70,
- "proxima_rodada_estimada": "2026-12-09 09:14:59 UTC",
+ "gerado_em": "2026-12-09 09:14:55 UTC",
+ "rodada": 71,
+ "proxima_rodada_estimada": "2026-12-09 09:29:55 UTC",
  "ultima_avaliacao": {
-  "rodada": 70,
-  "gerado_em": "2026-12-09 08:59:59 UTC",
+  "rodada": 71,
+  "gerado_em": "2026-12-09 09:14:55 UTC",
   "resumo": "BTC: Mantendo SHORT · ETH: Mantendo SHORT · SOL: Mantendo SHORT",
   "analises": [
    {
     "ativo": "BTC",
-    "preco": 48532.27,
+    "preco": 48393.42,
     "vela_fechada_em": "2026-12-09 04:00 UTC",
     "ema_curta": 47360.13,
     "ema_longa": 47886.4,
@@ -294,7 +359,7 @@
    },
    {
     "ativo": "ETH",
-    "preco": 1443.65,
+    "preco": 1440.65,
     "vela_fechada_em": "2026-12-09 04:00 UTC",
     "ema_curta": 1436.35,
     "ema_longa": 1453.39,
@@ -313,7 +378,7 @@
    },
    {
     "ativo": "SOL",
-    "preco": 60.51,
+    "preco": 60.42,
     "vela_fechada_em": "2026-12-09 04:00 UTC",
     "ema_curta": 59.93,
     "ema_longa": 60.85,
