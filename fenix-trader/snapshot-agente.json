@@ -2,89 +2,45 @@
  "versao": 1,
  "demo": true,
  "agente": "Fenix Trader",
- "gerado_em": "2026-12-09 10:29:54 UTC",
- "total_runs": 76,
- "ultima_rodada": "2026-12-09 10:29:54 UTC",
- "saldo": 9900.0,
+ "gerado_em": "2026-12-09 16:29:59 UTC",
+ "total_runs": 100,
+ "ultima_rodada": "2026-12-09 16:29:59 UTC",
+ "saldo": 9700.0,
  "saldo_inicial": 10000.0,
- "patrimonio": 9834.86,
+ "patrimonio": 9700.0,
  "pico_patrimonio": 10157.6,
- "max_drawdown_pct": 3.18,
- "trades_fechados": 1,
+ "max_drawdown_pct": 4.51,
+ "trades_fechados": 3,
  "acertos": 0,
  "taxa_acerto_pct": 0.0,
+ "modo_recuperacao": true,
+ "risco_atual_pct": 0.5,
+ "perdas_realizadas_acumuladas_usd": -300.0,
+ "limite_recuperacao_usd": 300.0,
+ "limite_saida_recuperacao_usd": 150.0,
+ "precisa_recuperar_usd": 150.0,
+ "status_sobrevivencia": "MODO RECUPERAÇÃO — precisa recuperar US$ 150.00 para voltar ao normal",
  "precos": {
   "BTC": {
-   "preco": 48673.58,
+   "preco": 50653.14,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-09 10:29:49 UTC"
+   "quando": "2026-12-09 16:29:54 UTC"
   },
   "ETH": {
-   "preco": 1446.78,
+   "preco": 1512.25,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-09 10:29:49 UTC"
+   "quando": "2026-12-09 16:29:54 UTC"
   },
   "SOL": {
-   "preco": 60.62,
+   "preco": 62.29,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-09 10:29:49 UTC"
+   "quando": "2026-12-09 16:29:54 UTC"
   }
  },
- "posicoes": [
-  {
-   "id": "SOL-0001",
-   "ativo": "SOL",
-   "lado": "short",
-   "entrada": 60.09,
-   "tamanho": 51.546392,
-   "stop": 62.03,
-   "alvo": 57.18,
-   "aberto_em": "2026-12-09 00:46:35 UTC",
-   "origem": "manual",
-   "motivo": "ABERTURA MANUAL a pedido do Guilherme (nao e sinal da estrategia) | Cruzamento EMA12 x EMA26 (para baixo) na vela fechada de 2026-12-08 20:00 UTC | EMA12 59.92 x EMA26 61.00 | RSI14 44.4 | ATR14 1.94",
-   "indicadores": {
-    "ema_curta": 59.92,
-    "ema_longa": 61.0,
-    "rsi14": 44.41,
-    "atr14": 1.94,
-    "fechamento": 59.66,
-    "vela_fechada_em": "2026-12-08 20:00 UTC"
-   },
-   "preco_atual": 60.62,
-   "preco_estimado": false,
-   "fonte_preco": "coinbase",
-   "pnl_aberto": -27.32,
-   "pnl_liquido_taxa": -33.54
-  },
-  {
-   "id": "ETH-0003",
-   "ativo": "ETH",
-   "lado": "short",
-   "entrada": 1429.86,
-   "tamanho": 2.235136,
-   "stop": 1474.6,
-   "alvo": 1362.75,
-   "aberto_em": "2026-12-09 00:56:59 UTC",
-   "origem": "manual",
-   "motivo": "ABERTURA MANUAL a pedido do Guilherme (nao e sinal da estrategia) | Cruzamento EMA12 x EMA26 (para baixo) na vela fechada de 2026-12-08 20:00 UTC | EMA12 1,438.83 x EMA26 1,457.33 | RSI14 44.6 | ATR14 44.74",
-   "indicadores": {
-    "ema_curta": 1438.83,
-    "ema_longa": 1457.33,
-    "rsi14": 44.64,
-    "atr14": 44.74,
-    "fechamento": 1428.19,
-    "vela_fechada_em": "2026-12-08 20:00 UTC"
-   },
-   "preco_atual": 1446.78,
-   "preco_estimado": false,
-   "fonte_preco": "coinbase",
-   "pnl_aberto": -37.82,
-   "pnl_liquido_taxa": -44.25
-  }
- ],
+ "posicoes": [],
  "ultimos_trades": [
   {
    "id": "BTC-0002",
@@ -100,11 +56,41 @@
    "resultado_usd": -100.0,
    "resultado_liquido_taxa": -106.08,
    "taxa_total": 6.08
+  },
+  {
+   "id": "ETH-0003",
+   "ativo": "ETH",
+   "lado": "short",
+   "entrada": 1429.86,
+   "saida": 1474.6,
+   "tamanho": 2.235136,
+   "aberto_em": "2026-12-09 00:56:59 UTC",
+   "fechado_em": "2026-12-09 13:00:06 UTC",
+   "origem": "manual",
+   "motivo_saida": "stop loss",
+   "resultado_usd": -100.0,
+   "resultado_liquido_taxa": -106.49,
+   "taxa_total": 6.49
+  },
+  {
+   "id": "SOL-0001",
+   "ativo": "SOL",
+   "lado": "short",
+   "entrada": 60.09,
+   "saida": 62.03,
+   "tamanho": 51.546392,
+   "aberto_em": "2026-12-09 00:46:35 UTC",
+   "fechado_em": "2026-12-09 13:00:07 UTC",
+   "origem": "manual",
+   "motivo_saida": "stop loss",
+   "resultado_usd": -100.0,
+   "resultado_liquido_taxa": -106.29,
+   "taxa_total": 6.29
   }
  ],
  "ultimos_eventos": [
-  "BTC: FECHOU SHORT a US$ 48,997.60 (stop loss) | resultado US$ -100.00",
-  "ETH: mantendo SHORT (entrada US$ 1,429.86, stop US$ 1,474.60, alvo US$ 1,362.75, RSI 46.7)",
-  "SOL: mantendo SHORT (entrada US$ 60.09, stop US$ 62.03, alvo US$ 57.18, RSI 47.2)"
+  "BTC: sem sinal (EMA12 48,011.44 x EMA26 48,132.09, RSI 61.7)",
+  "ETH: sem sinal (EMA12 1,450.94 x EMA26 1,458.02, RSI 60.6)",
+  "SOL: sem sinal (EMA12 60.47 x EMA26 60.98, RSI 56.9)"
  ]
 }
