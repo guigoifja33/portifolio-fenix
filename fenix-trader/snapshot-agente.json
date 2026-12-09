@@ -2,35 +2,35 @@
  "versao": 1,
  "demo": true,
  "agente": "Fenix Trader",
- "gerado_em": "2026-12-09 09:14:55 UTC",
- "total_runs": 71,
- "ultima_rodada": "2026-12-09 09:14:55 UTC",
- "saldo": 10000.0,
+ "gerado_em": "2026-12-09 10:29:54 UTC",
+ "total_runs": 76,
+ "ultima_rodada": "2026-12-09 10:29:54 UTC",
+ "saldo": 9900.0,
  "saldo_inicial": 10000.0,
- "patrimonio": 9896.95,
+ "patrimonio": 9834.86,
  "pico_patrimonio": 10157.6,
- "max_drawdown_pct": 2.76,
- "trades_fechados": 0,
+ "max_drawdown_pct": 3.18,
+ "trades_fechados": 1,
  "acertos": 0,
- "taxa_acerto_pct": null,
+ "taxa_acerto_pct": 0.0,
  "precos": {
   "BTC": {
-   "preco": 48393.42,
+   "preco": 48673.58,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-09 09:14:51 UTC"
+   "quando": "2026-12-09 10:29:49 UTC"
   },
   "ETH": {
-   "preco": 1440.65,
+   "preco": 1446.78,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-09 09:14:51 UTC"
+   "quando": "2026-12-09 10:29:49 UTC"
   },
   "SOL": {
-   "preco": 60.42,
+   "preco": 60.62,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-09 09:14:51 UTC"
+   "quando": "2026-12-09 10:29:49 UTC"
   }
  },
  "posicoes": [
@@ -53,36 +53,11 @@
     "fechamento": 59.66,
     "vela_fechada_em": "2026-12-08 20:00 UTC"
    },
-   "preco_atual": 60.42,
+   "preco_atual": 60.62,
    "preco_estimado": false,
    "fonte_preco": "coinbase",
-   "pnl_aberto": -17.01,
-   "pnl_liquido_taxa": -23.22
-  },
-  {
-   "id": "BTC-0002",
-   "ativo": "BTC",
-   "lado": "short",
-   "entrada": 47410.8,
-   "tamanho": 0.06302,
-   "stop": 48997.6,
-   "alvo": 45030.6,
-   "aberto_em": "2026-12-09 00:56:53 UTC",
-   "origem": "manual",
-   "motivo": "ABERTURA MANUAL a pedido do Guilherme (nao e sinal da estrategia) | Cruzamento EMA12 x EMA26 (para baixo) na vela fechada de 2026-12-08 20:00 UTC | EMA12 47,165.61 x EMA26 47,895.46 | RSI14 46.4 | ATR14 1,586.80",
-   "indicadores": {
-    "ema_curta": 47165.61,
-    "ema_longa": 47895.46,
-    "rsi14": 46.35,
-    "atr14": 1586.8,
-    "fechamento": 47283.62,
-    "vela_fechada_em": "2026-12-08 20:00 UTC"
-   },
-   "preco_atual": 48393.42,
-   "preco_estimado": false,
-   "fonte_preco": "coinbase",
-   "pnl_aberto": -61.92,
-   "pnl_liquido_taxa": -67.96
+   "pnl_aberto": -27.32,
+   "pnl_liquido_taxa": -33.54
   },
   {
    "id": "ETH-0003",
@@ -103,16 +78,32 @@
     "fechamento": 1428.19,
     "vela_fechada_em": "2026-12-08 20:00 UTC"
    },
-   "preco_atual": 1440.65,
+   "preco_atual": 1446.78,
    "preco_estimado": false,
    "fonte_preco": "coinbase",
-   "pnl_aberto": -24.12,
-   "pnl_liquido_taxa": -30.53
+   "pnl_aberto": -37.82,
+   "pnl_liquido_taxa": -44.25
   }
  ],
- "ultimos_trades": [],
+ "ultimos_trades": [
+  {
+   "id": "BTC-0002",
+   "ativo": "BTC",
+   "lado": "short",
+   "entrada": 47410.8,
+   "saida": 48997.6,
+   "tamanho": 0.06302,
+   "aberto_em": "2026-12-09 00:56:53 UTC",
+   "fechado_em": "2026-12-09 10:29:51 UTC",
+   "origem": "manual",
+   "motivo_saida": "stop loss",
+   "resultado_usd": -100.0,
+   "resultado_liquido_taxa": -106.08,
+   "taxa_total": 6.08
+  }
+ ],
  "ultimos_eventos": [
-  "BTC: mantendo SHORT (entrada US$ 47,410.80, stop US$ 48,997.60, alvo US$ 45,030.60, RSI 51.4)",
+  "BTC: FECHOU SHORT a US$ 48,997.60 (stop loss) | resultado US$ -100.00",
   "ETH: mantendo SHORT (entrada US$ 1,429.86, stop US$ 1,474.60, alvo US$ 1,362.75, RSI 46.7)",
   "SOL: mantendo SHORT (entrada US$ 60.09, stop US$ 62.03, alvo US$ 57.18, RSI 47.2)"
  ]
