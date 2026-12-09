@@ -2,9 +2,9 @@
  "versao": 1,
  "demo": true,
  "agente": "Fenix Trader",
- "gerado_em": "2026-12-09 19:14:59 UTC",
- "total_runs": 111,
- "ultima_rodada": "2026-12-09 19:14:59 UTC",
+ "gerado_em": "2026-12-09 20:00:02 UTC",
+ "total_runs": 114,
+ "ultima_rodada": "2026-12-09 20:00:02 UTC",
  "saldo": 9700.0,
  "saldo_inicial": 10000.0,
  "patrimonio": 9700.0,
@@ -22,22 +22,22 @@
  "status_sobrevivencia": "MODO RECUPERAÇÃO — precisa recuperar US$ 150.00 para voltar ao normal",
  "precos": {
   "BTC": {
-   "preco": 49678.55,
+   "preco": 49925.92,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-09 19:14:54 UTC"
+   "quando": "2026-12-09 19:59:57 UTC"
   },
   "ETH": {
-   "preco": 1479.57,
+   "preco": 1493.15,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-09 19:14:54 UTC"
+   "quando": "2026-12-09 19:59:57 UTC"
   },
   "SOL": {
-   "preco": 61.17,
+   "preco": 61.61,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-09 19:14:54 UTC"
+   "quando": "2026-12-09 19:59:57 UTC"
   }
  },
  "posicoes": [],
@@ -90,7 +90,7 @@
  ],
  "ultimos_eventos": [
   "BTC: sem sinal (EMA12 48,011.44 x EMA26 48,132.10, RSI 61.7)",
-  "ETH: sem sinal (EMA12 1,450.94 x EMA26 1,458.02, RSI 60.6)",
-  "SOL: sem sinal (EMA12 60.47 x EMA26 60.98, RSI 56.9)"
+  "ETH: sem sinal (EMA12 1,457.42 x EMA26 1,460.62, RSI 54.8)",
+  "SOL: sem sinal (EMA12 60.65 x EMA26 61.03, RSI 52.0)"
  ]
 }
