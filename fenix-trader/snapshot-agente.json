@@ -2,9 +2,9 @@
  "versao": 1,
  "demo": true,
  "agente": "Fenix Trader",
- "gerado_em": "2026-12-10 00:15:02 UTC",
- "total_runs": 131,
- "ultima_rodada": "2026-12-10 00:15:02 UTC",
+ "gerado_em": "2026-12-10 00:29:59 UTC",
+ "total_runs": 132,
+ "ultima_rodada": "2026-12-10 00:29:59 UTC",
  "saldo": 9700.0,
  "saldo_inicial": 10000.0,
  "patrimonio": 9700.0,
@@ -22,22 +22,22 @@
  "status_sobrevivencia": "MODO RECUPERAÇÃO — precisa recuperar US$ 150.00 para voltar ao normal",
  "precos": {
   "BTC": {
-   "preco": 50176.17,
+   "preco": 50119.19,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-10 00:14:57 UTC"
+   "quando": "2026-12-10 00:29:54 UTC"
   },
   "ETH": {
-   "preco": 1505.44,
+   "preco": 1501.98,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-10 00:14:57 UTC"
+   "quando": "2026-12-10 00:29:54 UTC"
   },
   "SOL": {
-   "preco": 62.18,
+   "preco": 61.91,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-10 00:14:57 UTC"
+   "quando": "2026-12-10 00:29:54 UTC"
   }
  },
  "posicoes": [],
