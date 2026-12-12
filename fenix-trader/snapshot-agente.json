@@ -3,9 +3,9 @@
  "demo": true,
  "agente": "Fenix Trader",
  "timeframe": "M15",
- "gerado_em": "2026-12-12 21:29:54 UTC",
- "total_runs": 410,
- "ultima_rodada": "2026-12-12 21:29:54 UTC",
+ "gerado_em": "2026-12-12 21:59:59 UTC",
+ "total_runs": 412,
+ "ultima_rodada": "2026-12-12 21:59:59 UTC",
  "saldo": 9846.83,
  "saldo_inicial": 10000.0,
  "patrimonio": 9846.83,
@@ -23,25 +23,52 @@
  "status_sobrevivencia": "MODO RECUPERAÇÃO — precisa recuperar US$ 3.17 para voltar ao normal",
  "precos": {
   "BTC": {
-   "preco": 47888.32,
+   "preco": 47993.91,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-12 21:29:49 UTC"
+   "quando": "2026-12-12 21:59:54 UTC"
   },
   "ETH": {
-   "preco": 1463.89,
+   "preco": 1467.09,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-12 21:29:49 UTC"
+   "quando": "2026-12-12 21:59:54 UTC"
   },
   "SOL": {
    "preco": 57.53,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-12 21:29:49 UTC"
+   "quando": "2026-12-12 21:59:54 UTC"
   }
  },
- "posicoes": [],
+ "posicoes": [
+  {
+   "id": "BTC-0006",
+   "ativo": "BTC",
+   "lado": "long",
+   "entrada": 47993.91,
+   "tamanho": 0.385969,
+   "stop": 47866.35,
+   "alvo": 48185.25,
+   "aberto_em": "2026-12-12 21:59:56 UTC",
+   "origem": "agente",
+   "motivo": "Cruzamento EMA12 x EMA26 (para cima) na vela fechada de 2026-12-12 21:30 UTC | EMA12 47,851.97 x EMA26 47,840.06 | RSI14 65.1 | ATR14 127.56",
+   "indicadores": {
+    "ema_curta": 47851.97,
+    "ema_longa": 47840.06,
+    "rsi14": 65.08,
+    "atr14": 127.56,
+    "rsi_limite": 60,
+    "fechamento": 48066.75,
+    "vela_fechada_em": "2026-12-12 21:30 UTC"
+   },
+   "preco_atual": 47993.91,
+   "preco_estimado": false,
+   "fonte_preco": "coinbase",
+   "pnl_aberto": 0.0,
+   "pnl_liquido_taxa": -37.05
+  }
+ ],
  "ultimos_trades": [
   {
    "id": "BTC-0002",
@@ -120,8 +147,8 @@
   }
  ],
  "ultimos_eventos": [
-  "BTC: sem sinal (EMA12 47,793.42 x EMA26 47,814.07, RSI 52.0)",
-  "ETH: sem sinal (EMA12 1,462.89 x EMA26 1,463.79, RSI 47.8)",
-  "SOL: sem sinal (EMA12 57.55 x EMA26 57.65, RSI 42.1)"
+  "BTC: ABRIU LONG 0.385969 a US$ 47,993.91 | stop US$ 47,866.35 | alvo US$ 48,185.25 | RSI 65.1 EMA12 47,851.97 EMA26 47,840.06 | risco 0.5% (MODO RECUPERAÇÃO)",
+  "ETH: sem sinal (EMA12 1,464.08 x EMA26 1,464.25, RSI 62.9)",
+  "SOL: sem sinal (EMA12 57.58 x EMA26 57.65, RSI 54.7)"
  ]
 }
