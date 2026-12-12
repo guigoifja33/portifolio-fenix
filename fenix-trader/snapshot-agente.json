@@ -3,12 +3,12 @@
  "demo": true,
  "agente": "Fenix Trader",
  "timeframe": "M15",
- "gerado_em": "2026-12-11 23:44:56 UTC",
- "total_runs": 323,
- "ultima_rodada": "2026-12-11 23:44:55 UTC",
+ "gerado_em": "2026-12-11 23:59:55 UTC",
+ "total_runs": 324,
+ "ultima_rodada": "2026-12-11 23:59:55 UTC",
  "saldo": 9772.75,
  "saldo_inicial": 10000.0,
- "patrimonio": 9794.82,
+ "patrimonio": 9812.16,
  "pico_patrimonio": 10157.6,
  "max_drawdown_pct": 4.52,
  "trades_fechados": 4,
@@ -23,22 +23,22 @@
  "status_sobrevivencia": "MODO RECUPERAÇÃO — precisa recuperar US$ 77.25 para voltar ao normal",
  "precos": {
   "BTC": {
-   "preco": 46915.76,
+   "preco": 46933.17,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-11 23:44:50 UTC"
+   "quando": "2026-12-11 23:59:50 UTC"
   },
   "ETH": {
-   "preco": 1445.74,
+   "preco": 1448.57,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-11 23:44:50 UTC"
+   "quando": "2026-12-11 23:59:50 UTC"
   },
   "SOL": {
-   "preco": 57.18,
+   "preco": 57.29,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-11 23:44:50 UTC"
+   "quando": "2026-12-11 23:59:50 UTC"
   }
  },
  "posicoes": [
@@ -62,11 +62,11 @@
     "fechamento": 57.09,
     "vela_fechada_em": "2026-12-11 22:15 UTC"
    },
-   "preco_atual": 57.18,
+   "preco_atual": 57.29,
    "preco_estimado": false,
    "fonte_preco": "coinbase",
-   "pnl_aberto": 22.07,
-   "pnl_liquido_taxa": 4.06
+   "pnl_aberto": 39.41,
+   "pnl_liquido_taxa": 21.38
   }
  ],
  "ultimos_trades": [
@@ -132,8 +132,8 @@
   }
  ],
  "ultimos_eventos": [
-  "BTC: sem sinal (EMA12 46,735.25 x EMA26 46,689.45, RSI 57.9)",
-  "ETH: sem sinal (EMA12 1,443.04 x EMA26 1,442.13, RSI 54.9)",
-  "SOL: mantendo LONG (entrada US$ 57.04, stop US$ 56.73, alvo US$ 57.51, RSI 62.9)"
+  "BTC: sem sinal (EMA12 46,762.92 x EMA26 46,706.17, RSI 59.8)",
+  "ETH: sem sinal (EMA12 1,443.43 x EMA26 1,442.39, RSI 55.4)",
+  "SOL: mantendo LONG (entrada US$ 57.04, stop US$ 56.73, alvo US$ 57.51, RSI 63.2)"
  ]
 }
