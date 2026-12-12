@@ -5,53 +5,6 @@
  "cadencia_min": 15,
  "historico": [
   {
-   "rodada": 402,
-   "gerado_em": "2026-12-12 19:29:53 UTC",
-   "resumo": "BTC: Sem sinal — aguardando · ETH: Sem sinal — aguardando · SOL: Sem sinal — aguardando",
-   "analises": [
-    {
-     "ativo": "BTC",
-     "preco": 47743.14,
-     "vela_fechada_em": "2026-12-12 19:00 UTC",
-     "ema_curta": 47813.61,
-     "ema_longa": 47842.53,
-     "rsi14": 44.07,
-     "atr14": 145.89,
-     "acao": "manter",
-     "decisao": "Sem sinal — sem cruzamento com RSI no filtro — aguardando o proximo candle de 15 min",
-     "decisao_curta": "Sem sinal — aguardando",
-     "posicao_antes": null
-    },
-    {
-     "ativo": "ETH",
-     "preco": 1462.69,
-     "vela_fechada_em": "2026-12-12 19:00 UTC",
-     "ema_curta": 1462.83,
-     "ema_longa": 1464.55,
-     "rsi14": 45.31,
-     "atr14": 4.11,
-     "acao": "manter",
-     "decisao": "Sem sinal — sem cruzamento com RSI no filtro — aguardando o proximo candle de 15 min",
-     "decisao_curta": "Sem sinal — aguardando",
-     "posicao_antes": null
-    },
-    {
-     "ativo": "SOL",
-     "preco": 57.49,
-     "vela_fechada_em": "2026-12-12 19:00 UTC",
-     "ema_curta": 57.63,
-     "ema_longa": 57.76,
-     "rsi14": 39.98,
-     "atr14": 0.21,
-     "acao": "manter",
-     "decisao": "Sem sinal — sem cruzamento com RSI no filtro — aguardando o proximo candle de 15 min",
-     "decisao_curta": "Sem sinal — aguardando",
-     "posicao_antes": null
-    }
-   ],
-   "executados": []
-  },
-  {
    "rodada": 403,
    "gerado_em": "2026-12-12 19:45:02 UTC",
    "resumo": "BTC: Sem sinal — aguardando · ETH: Sem sinal — aguardando · SOL: Sem sinal — aguardando",
@@ -586,26 +539,79 @@
     }
    ],
    "executados": []
+  },
+  {
+   "rodada": 414,
+   "gerado_em": "2026-12-12 22:29:55 UTC",
+   "resumo": "BTC: Mantendo LONG · ETH: Sem sinal — aguardando · SOL: Sem sinal — aguardando",
+   "analises": [
+    {
+     "ativo": "BTC",
+     "preco": 48112.78,
+     "vela_fechada_em": "2026-12-12 22:00 UTC",
+     "ema_curta": 47890.35,
+     "ema_longa": 47861.08,
+     "rsi14": 58.4,
+     "atr14": 121.37,
+     "acao": "manter",
+     "decisao": "Mantendo LONG — stop US$ 47,866.35, alvo US$ 48,185.25, RSI 58.4",
+     "decisao_curta": "Mantendo LONG",
+     "posicao_antes": {
+      "id": "BTC-0006",
+      "lado": "long",
+      "entrada": 47993.91,
+      "stop": 47866.35,
+      "alvo": 48185.25
+     }
+    },
+    {
+     "ativo": "ETH",
+     "preco": 1470.06,
+     "vela_fechada_em": "2026-12-12 22:00 UTC",
+     "ema_curta": 1464.93,
+     "ema_longa": 1464.65,
+     "rsi14": 56.64,
+     "atr14": 3.52,
+     "acao": "manter",
+     "decisao": "Sem sinal — sem cruzamento com RSI no filtro — aguardando o proximo candle de 15 min",
+     "decisao_curta": "Sem sinal — aguardando",
+     "posicao_antes": null
+    },
+    {
+     "ativo": "SOL",
+     "preco": 57.66,
+     "vela_fechada_em": "2026-12-12 22:00 UTC",
+     "ema_curta": 57.57,
+     "ema_longa": 57.63,
+     "rsi14": 46.39,
+     "atr14": 0.19,
+     "acao": "manter",
+     "decisao": "Sem sinal — sem cruzamento com RSI no filtro — aguardando o proximo candle de 15 min",
+     "decisao_curta": "Sem sinal — aguardando",
+     "posicao_antes": null
+    }
+   ],
+   "executados": []
   }
  ],
- "gerado_em": "2026-12-12 22:14:53 UTC",
- "rodada": 413,
- "proxima_rodada_estimada": "2026-12-12 22:29:53 UTC",
+ "gerado_em": "2026-12-12 22:29:55 UTC",
+ "rodada": 414,
+ "proxima_rodada_estimada": "2026-12-12 22:44:55 UTC",
  "ultima_avaliacao": {
-  "rodada": 413,
-  "gerado_em": "2026-12-12 22:14:53 UTC",
+  "rodada": 414,
+  "gerado_em": "2026-12-12 22:29:55 UTC",
   "resumo": "BTC: Mantendo LONG · ETH: Sem sinal — aguardando · SOL: Sem sinal — aguardando",
   "analises": [
    {
     "ativo": "BTC",
-    "preco": 47989.86,
-    "vela_fechada_em": "2026-12-12 21:45 UTC",
-    "ema_curta": 47873.8,
-    "ema_longa": 47851.46,
-    "rsi14": 59.36,
-    "atr14": 125.07,
+    "preco": 48112.78,
+    "vela_fechada_em": "2026-12-12 22:00 UTC",
+    "ema_curta": 47890.35,
+    "ema_longa": 47861.08,
+    "rsi14": 58.4,
+    "atr14": 121.37,
     "acao": "manter",
-    "decisao": "Mantendo LONG — stop US$ 47,866.35, alvo US$ 48,185.25, RSI 59.4",
+    "decisao": "Mantendo LONG — stop US$ 47,866.35, alvo US$ 48,185.25, RSI 58.4",
     "decisao_curta": "Mantendo LONG",
     "posicao_antes": {
      "id": "BTC-0006",
@@ -617,12 +623,12 @@
    },
    {
     "ativo": "ETH",
-    "preco": 1467.33,
-    "vela_fechada_em": "2026-12-12 21:45 UTC",
-    "ema_curta": 1464.54,
-    "ema_longa": 1464.45,
-    "rsi14": 56.51,
-    "atr14": 3.61,
+    "preco": 1470.06,
+    "vela_fechada_em": "2026-12-12 22:00 UTC",
+    "ema_curta": 1464.93,
+    "ema_longa": 1464.65,
+    "rsi14": 56.64,
+    "atr14": 3.52,
     "acao": "manter",
     "decisao": "Sem sinal — sem cruzamento com RSI no filtro — aguardando o proximo candle de 15 min",
     "decisao_curta": "Sem sinal — aguardando",
@@ -630,11 +636,11 @@
    },
    {
     "ativo": "SOL",
-    "preco": 57.57,
-    "vela_fechada_em": "2026-12-12 21:45 UTC",
+    "preco": 57.66,
+    "vela_fechada_em": "2026-12-12 22:00 UTC",
     "ema_curta": 57.57,
-    "ema_longa": 57.64,
-    "rsi14": 45.0,
+    "ema_longa": 57.63,
+    "rsi14": 46.39,
     "atr14": 0.19,
     "acao": "manter",
     "decisao": "Sem sinal — sem cruzamento com RSI no filtro — aguardando o proximo candle de 15 min",

@@ -3,12 +3,12 @@
  "demo": true,
  "agente": "Fenix Trader",
  "timeframe": "M15",
- "gerado_em": "2026-12-12 22:14:53 UTC",
- "total_runs": 413,
- "ultima_rodada": "2026-12-12 22:14:53 UTC",
+ "gerado_em": "2026-12-12 22:29:55 UTC",
+ "total_runs": 414,
+ "ultima_rodada": "2026-12-12 22:29:55 UTC",
  "saldo": 9846.83,
  "saldo_inicial": 10000.0,
- "patrimonio": 9845.27,
+ "patrimonio": 9892.71,
  "pico_patrimonio": 10157.6,
  "max_drawdown_pct": 4.52,
  "trades_fechados": 5,
@@ -23,22 +23,22 @@
  "status_sobrevivencia": "MODO RECUPERAÇÃO — precisa recuperar US$ 3.17 para voltar ao normal",
  "precos": {
   "BTC": {
-   "preco": 47989.86,
+   "preco": 48112.78,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-12 22:14:48 UTC"
+   "quando": "2026-12-12 22:29:50 UTC"
   },
   "ETH": {
-   "preco": 1467.33,
+   "preco": 1470.06,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-12 22:14:48 UTC"
+   "quando": "2026-12-12 22:29:50 UTC"
   },
   "SOL": {
-   "preco": 57.57,
+   "preco": 57.66,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-12 22:14:48 UTC"
+   "quando": "2026-12-12 22:29:50 UTC"
   }
  },
  "posicoes": [
@@ -62,11 +62,11 @@
     "fechamento": 48066.75,
     "vela_fechada_em": "2026-12-12 21:30 UTC"
    },
-   "preco_atual": 47989.86,
+   "preco_atual": 48112.78,
    "preco_estimado": false,
    "fonte_preco": "coinbase",
-   "pnl_aberto": -1.56,
-   "pnl_liquido_taxa": -38.61
+   "pnl_aberto": 45.88,
+   "pnl_liquido_taxa": 8.79
   }
  ],
  "ultimos_trades": [
@@ -147,8 +147,8 @@
   }
  ],
  "ultimos_eventos": [
-  "BTC: mantendo LONG (entrada US$ 47,993.91, stop US$ 47,866.35, alvo US$ 48,185.25, RSI 59.4)",
-  "ETH: sem sinal (EMA12 1,464.54 x EMA26 1,464.45, RSI 56.5)",
-  "SOL: sem sinal (EMA12 57.57 x EMA26 57.64, RSI 45.0)"
+  "BTC: mantendo LONG (entrada US$ 47,993.91, stop US$ 47,866.35, alvo US$ 48,185.25, RSI 58.4)",
+  "ETH: sem sinal (EMA12 1,464.93 x EMA26 1,464.65, RSI 56.6)",
+  "SOL: sem sinal (EMA12 57.57 x EMA26 57.63, RSI 46.4)"
  ]
 }
