@@ -3,42 +3,42 @@
  "demo": true,
  "agente": "Fenix Trader",
  "timeframe": "M15",
- "gerado_em": "2026-12-13 01:29:56 UTC",
- "total_runs": 426,
- "ultima_rodada": "2026-12-13 01:29:56 UTC",
- "saldo": 9699.62,
+ "gerado_em": "2026-12-13 16:14:53 UTC",
+ "total_runs": 485,
+ "ultima_rodada": "2026-12-13 16:14:53 UTC",
+ "saldo": 9602.62,
  "saldo_inicial": 10000.0,
- "patrimonio": 9699.62,
+ "patrimonio": 9602.62,
  "pico_patrimonio": 10157.6,
- "max_drawdown_pct": 4.52,
- "trades_fechados": 8,
+ "max_drawdown_pct": 5.46,
+ "trades_fechados": 10,
  "acertos": 2,
- "taxa_acerto_pct": 25.0,
+ "taxa_acerto_pct": 20.0,
  "modo_recuperacao": true,
  "risco_atual_pct": 0.5,
- "perdas_realizadas_acumuladas_usd": -300.38,
+ "perdas_realizadas_acumuladas_usd": -397.38,
  "limite_recuperacao_usd": 300.0,
  "limite_saida_recuperacao_usd": 150.0,
- "precisa_recuperar_usd": 150.38,
- "status_sobrevivencia": "MODO RECUPERAÇÃO — precisa recuperar US$ 150.38 para voltar ao normal",
+ "precisa_recuperar_usd": 247.38,
+ "status_sobrevivencia": "MODO RECUPERAÇÃO — precisa recuperar US$ 247.38 para voltar ao normal",
  "precos": {
   "BTC": {
-   "preco": 47806.65,
+   "preco": 47855.27,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-13 01:29:51 UTC"
+   "quando": "2026-12-13 16:14:48 UTC"
   },
   "ETH": {
-   "preco": 1465.17,
+   "preco": 1477.31,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-13 01:29:51 UTC"
+   "quando": "2026-12-13 16:14:48 UTC"
   },
   "SOL": {
-   "preco": 57.36,
+   "preco": 57.64,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-13 01:29:51 UTC"
+   "quando": "2026-12-13 16:14:48 UTC"
   }
  },
  "posicoes": [],
@@ -162,11 +162,41 @@
    "resultado_usd": -48.99,
    "resultado_liquido_taxa": -81.77,
    "taxa_total": 32.78
+  },
+  {
+   "id": "ETH-0010",
+   "ativo": "ETH",
+   "lado": "short",
+   "entrada": 1472.53,
+   "saida": 1477.28,
+   "tamanho": 10.210126,
+   "aberto_em": "2026-12-13 11:14:51 UTC",
+   "fechado_em": "2026-12-13 11:29:50 UTC",
+   "origem": "agente",
+   "motivo_saida": "stop loss",
+   "resultado_usd": -48.5,
+   "resultado_liquido_taxa": -78.62,
+   "taxa_total": 30.12
+  },
+  {
+   "id": "BTC-0009",
+   "ativo": "BTC",
+   "lado": "short",
+   "entrada": 47653.43,
+   "saida": 47818.74,
+   "tamanho": 0.293377,
+   "aberto_em": "2026-12-13 10:44:50 UTC",
+   "fechado_em": "2026-12-13 11:44:49 UTC",
+   "origem": "agente",
+   "motivo_saida": "stop loss",
+   "resultado_usd": -48.5,
+   "resultado_liquido_taxa": -76.51,
+   "taxa_total": 28.01
   }
  ],
  "ultimos_eventos": [
-  "BTC: sem sinal (EMA12 47,733.87 x EMA26 47,776.25, RSI 49.5)",
-  "ETH: sem sinal (EMA12 1,462.19 x EMA26 1,462.89, RSI 52.0)",
-  "SOL: sem sinal (EMA12 57.33 x EMA26 57.43, RSI 48.0)"
+  "BTC: sem sinal (EMA12 47,863.17 x EMA26 47,895.92, RSI 46.1)",
+  "ETH: sem sinal (EMA12 1,480.14 x EMA26 1,479.36, RSI 52.4)",
+  "SOL: sem sinal (EMA12 57.56 x EMA26 57.59, RSI 53.1)"
  ]
 }
