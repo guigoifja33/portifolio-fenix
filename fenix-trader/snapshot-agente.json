@@ -3,72 +3,45 @@
  "demo": true,
  "agente": "Fenix Trader",
  "timeframe": "M15",
- "gerado_em": "2026-12-12 23:29:54 UTC",
- "total_runs": 418,
- "ultima_rodada": "2026-12-12 23:29:54 UTC",
- "saldo": 9797.6,
+ "gerado_em": "2026-12-13 00:59:55 UTC",
+ "total_runs": 424,
+ "ultima_rodada": "2026-12-13 00:59:55 UTC",
+ "saldo": 9699.62,
  "saldo_inicial": 10000.0,
- "patrimonio": 9797.6,
+ "patrimonio": 9699.62,
  "pico_patrimonio": 10157.6,
  "max_drawdown_pct": 4.52,
- "trades_fechados": 6,
+ "trades_fechados": 8,
  "acertos": 2,
- "taxa_acerto_pct": 33.3,
+ "taxa_acerto_pct": 25.0,
  "modo_recuperacao": true,
  "risco_atual_pct": 0.5,
- "perdas_realizadas_acumuladas_usd": -202.4,
+ "perdas_realizadas_acumuladas_usd": -300.38,
  "limite_recuperacao_usd": 300.0,
  "limite_saida_recuperacao_usd": 150.0,
- "precisa_recuperar_usd": 52.4,
- "status_sobrevivencia": "MODO RECUPERAÇÃO — precisa recuperar US$ 52.40 para voltar ao normal",
+ "precisa_recuperar_usd": 150.38,
+ "status_sobrevivencia": "MODO RECUPERAÇÃO — precisa recuperar US$ 150.38 para voltar ao normal",
  "precos": {
   "BTC": {
-   "preco": 47538.11,
+   "preco": 47714.42,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-12 23:29:49 UTC"
+   "quando": "2026-12-13 00:59:50 UTC"
   },
   "ETH": {
-   "preco": 1456.58,
+   "preco": 1463.49,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-12 23:29:49 UTC"
+   "quando": "2026-12-13 00:59:50 UTC"
   },
   "SOL": {
-   "preco": 57.05,
+   "preco": 57.31,
    "estimado": false,
    "fonte": "coinbase",
-   "quando": "2026-12-12 23:29:49 UTC"
+   "quando": "2026-12-13 00:59:50 UTC"
   }
  },
- "posicoes": [
-  {
-   "id": "ETH-0007",
-   "ativo": "ETH",
-   "lado": "short",
-   "entrada": 1456.58,
-   "tamanho": 11.23578,
-   "stop": 1460.94,
-   "alvo": 1450.04,
-   "aberto_em": "2026-12-12 23:29:52 UTC",
-   "origem": "agente",
-   "motivo": "Cruzamento EMA12 x EMA26 (para baixo) na vela fechada de 2026-12-12 23:00 UTC | EMA12 1,464.66 x EMA26 1,464.73 | RSI14 32.5 | ATR14 4.36",
-   "indicadores": {
-    "ema_curta": 1464.66,
-    "ema_longa": 1464.73,
-    "rsi14": 32.45,
-    "atr14": 4.36,
-    "rsi_limite": 60,
-    "fechamento": 1454.0,
-    "vela_fechada_em": "2026-12-12 23:00 UTC"
-   },
-   "preco_atual": 1456.58,
-   "preco_estimado": false,
-   "fonte_preco": "coinbase",
-   "pnl_aberto": 0.0,
-   "pnl_liquido_taxa": -32.73
-  }
- ],
+ "posicoes": [],
  "ultimos_trades": [
   {
    "id": "BTC-0002",
@@ -159,11 +132,41 @@
    "resultado_usd": -49.23,
    "resultado_liquido_taxa": -86.23,
    "taxa_total": 37.0
+  },
+  {
+   "id": "BTC-0008",
+   "ativo": "BTC",
+   "lado": "short",
+   "entrada": 47517.38,
+   "saida": 47677.47,
+   "tamanho": 0.306003,
+   "aberto_em": "2026-12-12 23:44:51 UTC",
+   "fechado_em": "2026-12-13 00:29:57 UTC",
+   "origem": "agente",
+   "motivo_saida": "stop loss",
+   "resultado_usd": -48.99,
+   "resultado_liquido_taxa": -78.12,
+   "taxa_total": 29.13
+  },
+  {
+   "id": "ETH-0007",
+   "ativo": "ETH",
+   "lado": "short",
+   "entrada": 1456.58,
+   "saida": 1460.94,
+   "tamanho": 11.23578,
+   "aberto_em": "2026-12-12 23:29:52 UTC",
+   "fechado_em": "2026-12-13 00:29:59 UTC",
+   "origem": "agente",
+   "motivo_saida": "stop loss",
+   "resultado_usd": -48.99,
+   "resultado_liquido_taxa": -81.77,
+   "taxa_total": 32.78
   }
  ],
  "ultimos_eventos": [
-  "BTC: sem sinal (EMA12 47,885.74 x EMA26 47,872.26, RSI 34.3)",
-  "ETH: ABRIU SHORT 11.23578 a US$ 1,456.58 | stop US$ 1,460.94 | alvo US$ 1,450.04 | RSI 32.5 EMA12 1,464.66 EMA26 1,464.73 | risco 0.5% (MODO RECUPERAÇÃO)",
-  "SOL: sem sinal (EMA12 57.51 x EMA26 57.59, RSI 30.2)"
+  "BTC: sem sinal (EMA12 47,728.56 x EMA26 47,781.25, RSI 46.6)",
+  "ETH: sem sinal (EMA12 1,461.56 x EMA26 1,462.75, RSI 50.4)",
+  "SOL: sem sinal (EMA12 57.32 x EMA26 57.44, RSI 47.2)"
  ]
 }
